@@ -7,7 +7,8 @@ type AnalyzeResponse = {
   reasons: string[]
 }
 
-const API_BASE = 'http://localhost:8000'
+// const API_BASE = 'http://localhost:8000'
+const API_BASE = 'https://email-threat-analyzer.onrender.com'
 
 function riskColor(risk: AnalyzeResponse['risk_level']) {
   if (risk === 'Critical') return '#b91c1c'
